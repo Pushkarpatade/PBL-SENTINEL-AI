@@ -1,5 +1,7 @@
 # AI-Powered Autonomous Cyber Defence & Incident Response
 
+> **Phase 1 snapshot:** Preserved as an earlier project copy. For the fuller maintained implementation, use [sentinelai](https://github.com/Pushkarpatade/sentinelai).
+
 ### SentinelAI — AI-Assisted Security Operations Prototype
 
 ![SentinelAI](https://img.shields.io/badge/Status-Prototype-orange) ![Python](https://img.shields.io/badge/Backend-FastAPI-blue) ![React](https://img.shields.io/badge/Frontend-React_18-cyan) ![AI](https://img.shields.io/badge/AI-LangGraph-purple)
