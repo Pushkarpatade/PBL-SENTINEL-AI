@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Use the maintained SentinelAI repository
+    url: https://github.com/Pushkarpatade/sentinelai/issues
+    about: This snapshot is retained for history; report current issues in the maintained repository.
